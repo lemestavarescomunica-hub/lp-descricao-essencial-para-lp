@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="O único método completo que transforma iniciantes em tocadores de viola caipira em semanas, não meses — com 107 músicas, videoaulas por QR Code e a orientação de um professor com 35 anos de experiência e 10.000+ alunos formados" />
+  <title>Descrição essencial para LP — Toque Sua Primeira Moda de Viola em Semanas, Não Anos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Source+Sans+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { 
+      font-family: 'Source Sans Pro', sans-serif; 
+      background-color: #1A1512; 
+      color: #F5F0EB;
+      line-height: 1.6;
+    }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', sans-serif; }
+
+    /* Animations */
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes pulse-cta { 0%,100% { box-shadow: 0 0 0 0 #E85D0466; } 50% { box-shadow: 0 0 0 14px #E85D0400; } }
+    @keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+    @keyframes countdown-tick { from { transform:scale(1.15); } to { transform:scale(1); } }
+
+    .fadeInUp { animation: fadeInUp 0.75s ease forwards; }
+    .pulse-cta { animation: pulse-cta 2s infinite; }
+    .float { animation: float 3s ease-in-out infinite; }
+
+    .benefit-card:hover { transform:translateY(-4px); box-shadow: 0 12px 32px #8B451333; }
+    .testimonial-card { transition: transform 0.2s, box-shadow 0.2s; }
+    .testimonial-card:hover { transform:translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+
+    /* Reveal on scroll */
+    .reveal { opacity:0; transform:translateY(28px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+
+    /* Sticky header */
+    #sticky-header { transition: background 0.3s ease; }
+
+    /* Gradient text */
+    .gradient-text {
+      background: linear-gradient(135deg, #8B4513, #E85D04);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Grid helpers */
+    .benefits-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:1.25rem; }
+    .testimonials-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:1.25rem; }
+
+    @media (max-width:640px) {
+      .hero-headline { font-size:2rem !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- URGENCY BAR -->
+  <div style="background:#E85D04; color:white; text-align:center; padding:0.6rem 1rem; font-size:0.9rem; font-weight:600; position:relative; z-index:50;">
+    🔥 ⚠️ ATENÇÃO: Lote atual com estoque limitado — garanta seu Manual antes que entre em lista de espera
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header id="sticky-header" style="position:sticky; top:0; z-index:40; background:#1A1512ee; backdrop-filter:blur(12px); border-bottom:1px solid #8B451322; padding:0.85rem 1.5rem; display:flex; align-items:center; justify-content:space-between;">
+    <span style="font-family:'Playfair Display',sans-serif; font-weight:800; color:#8B4513; font-size:1.1rem;">Descrição essencial para LP</span>
+    <a href="#oferta" style="background:#E85D04; color:white; padding:0.55rem 1.25rem; border-radius:8px; font-weight:700; text-decoration:none; font-size:0.9rem; transition:opacity 0.2s;" onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">QUERO TOCAR VIOLA CAIPIRA — GARANTIR MEU MANUAL AGORA</a>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" style="padding:5rem 1.5rem 4rem; text-align:center; background: linear-gradient(160deg, #1A1512 0%, #2D2520 100%);">
+    <div style="max-width:800px; margin:0 auto;">
+      <div class="fadeInUp" style="animation-delay:0.1s;">
+        <div style="display:inline-block; background:#8B451322; color:#8B4513; border-radius:999px; padding:0.4rem 1rem; font-size:0.85rem; font-weight:600; margin-bottom:1.5rem; border:1px solid #8B451344;">
+          ✦ Você não está comprando um livro de viola — está comprando a chave para destrancar um sonho que ficou guardado a vida inteira, com um guia de 35 anos de experiência segurando sua mão do zero até sua primeira moda tocada com emoção
+        </div>
+      </div>
+      <h1 class="hero-headline fadeInUp gradient-text" style="font-size:3.25rem; font-weight:900; line-height:1.15; margin-bottom:1.25rem; animation-delay:0.2s;">
+        Toque Sua Primeira Moda de Viola em Semanas, Não Anos
+      </h1>
+      <p class="fadeInUp" style="font-size:1.25rem; color:#B8A99A; margin-bottom:2rem; line-height:1.7; animation-delay:0.35s;">
+        O método completo que já formou mais de 10.000 tocadores de viola caipira — agora nas suas mãos, com 107 músicas e videoaulas passo a passo.
+      </p>
+      <p class="fadeInUp" style="color:#B8A99A; font-size:1rem; margin-bottom:2.5rem; max-width:640px; margin-left:auto; margin-right:auto; animation-delay:0.45s;">
+        Sabe aquele sonho de pegar a viola, dedilhar uma moda e ver os olhos da família brilhando? Ele não precisa mais esperar. Com o Manual da Viola Caipira do Prof. Paulo Tavares, você finalmente tem um caminho claro, organizado e possível — mesmo que nunca tenha tocado uma nota sequer. Chega de vídeos soltos, confusão e frustração. Agora é a sua vez.
+      </p>
+      <div class="fadeInUp" style="animation-delay:0.55s;">
+        <a href="#oferta" class="pulse-cta" style="display:inline-block; background:#E85D04; color:white; padding:1rem 2.5rem; border-radius:12px; font-size:1.1rem; font-weight:800; text-decoration:none; transition:transform 0.2s,opacity 0.2s;" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'">
+          👉 QUERO TOCAR VIOLA CAIPIRA — GARANTIR MEU MANUAL AGORA
+        </a>
+        <p style="color:#B8A99A; font-size:0.82rem; margin-top:0.75rem;">🔒 Garantia de 7 dias incondicional: se você abrir o manual, assistir às primeiras aulas e sentir que não é para você, devolvemos 100% do seu dinheiro sem perguntas. Você não arrisca nada — o sonho de tocar viola merece essa chance</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM SECTION -->
+  <section id="problema" style="padding:4rem 1.5rem; background:#2D2520;">
+    <div style="max-width:760px; margin:0 auto; text-align:center;">
+      <h2 class="reveal" style="font-size:2rem; font-weight:800; margin-bottom:1.25rem; color:#F5F0EB;">
+        Você Já Tentou Aprender Viola e Travou?
+      </h2>
+      <p class="reveal" style="color:#B8A99A; font-size:1.05rem; line-height:1.8;">
+        Talvez você já tenha passado horas no YouTube, pulando de vídeo em vídeo, sem saber qual assistir primeiro. Um ensina de um jeito, outro de outro, e no final você não consegue tocar uma música inteira. A frustração bate, o tempo passa, e aquele sonho de emocionar a família com uma viola vai ficando cada vez mais distante. E no fundo, começa aquela vozinha: 'Será que eu tenho talento?' ou 'Será que não é tarde demais?'. A verdade é que nunca faltou talento — faltou um método que fizesse sentido.
+      </p>
+    </div>
+    <!-- Pain points -->
+    <div class="reveal" style="max-width:900px; margin:2.5rem auto 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1rem;">
+      <div style="background:#1A1512; border-radius:10px; padding:1.25rem; border-left:3px solid #ef4444;">
+        <p style="font-weight:700; color:#ef4444; margin-bottom:0.4rem;">😩 Agora</p>
+        <p style="color:#B8A99A; font-size:0.95rem;">Frustração de querer tocar viola mas não saber por onde começar, perder horas em vídeos aleatórios do YouTube que não seguem uma ordem lógica e acabar desistindo sem tocar uma música sequer</p>
+      </div>
+      <div style="background:#1A1512; border-radius:10px; padding:1.25rem; border-left:3px solid #f97316;">
+        <p style="font-weight:700; color:#f97316; margin-bottom:0.4rem;">⚠️ No Futuro</p>
+        <p style="color:#B8A99A; font-size:0.95rem;">Cada ano que passa sem aprender é mais um ano longe do sonho, mais um Natal sem poder tocar para a família, mais memórias e tradições que não são vividas — e a sensação de que 'agora é tarde demais' só aumenta</p>
+      </div>
+      <div style="background:#1A1512; border-radius:10px; padding:1.25rem; border-left:3px solid #a855f7;">
+        <p style="font-weight:700; color:#a855f7; margin-bottom:0.4rem;">🎯 O Que Poucos Percebem</p>
+        <p style="color:#B8A99A; font-size:0.95rem;">O medo silencioso de que talvez você não tenha talento, que viola é difícil demais, ou que precisaria de aulas presenciais caras e tempo que não tem — quando na verdade só faltava um método organizado</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION SECTION -->
+  <section id="solucao" style="padding:4rem 1.5rem; background:#1A1512;">
+    <div style="max-width:760px; margin:0 auto; text-align:center;">
+      <h2 class="reveal" style="font-size:2rem; font-weight:800; margin-bottom:1.25rem;">
+        Agora Existe Um Caminho Simples Para Realizar Esse Sonho
+      </h2>
+      <p class="reveal" style="color:#B8A99A; font-size:1.05rem; line-height:1.8; margin-bottom:2rem;">
+        O Manual da Viola Caipira foi criado justamente para quem estava perdido. São 35 anos de experiência do Prof. Paulo Tavares condensados em um método que vai do zero absoluto até você tocar com confiança. Tudo organizado em ordem: primeiro os acordes básicos, depois os ritmos, as tablaturas, os ponteados — e 107 músicas para você praticar de verdade. Sem confusão. Sem pular etapas. Cada página te leva para a próxima, e os QR Codes te conectam direto às videoaulas no celular. É como ter o professor do seu lado, na sua casa, no seu tempo.
+      </p>
+      <!-- Story -->
+      <div class="reveal" style="background:#2D2520; border-radius:16px; padding:2rem; border:1px solid #8B451322; text-align:left;">
+        <p style="font-size:1rem; color:#B8A99A; line-height:1.8; font-style:italic;">O José tinha 58 anos e uma viola encostada no canto do quarto há mais de uma década. Toda vez que olhava pra ela, lembrava do pai tocando nas festas de São João. Tentou aprender sozinho, mas se perdeu. Tentou YouTube, mas era um vídeo aqui, outro ali, e nada fazia sentido. Quando encontrou o Manual da Viola Caipira, achou que seria mais do mesmo. Mas em 3 semanas, pela primeira vez na vida, tocou 'Chalana' do começo ao fim. No Natal seguinte, quando pegou a viola e começou a tocar para os netos, a esposa chorou. O José também. Não era só uma música — era um sonho de uma vida inteira finalmente realizado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS SECTION -->
+  <section id="beneficios" style="padding:4rem 1.5rem; background:#2D2520;">
+    <div style="max-width:1100px; margin:0 auto;">
+      <h2 class="reveal" style="font-size:2rem; font-weight:800; text-align:center; margin-bottom:2.5rem;">
+        ✅ O Que Você Vai Conquistar
+      </h2>
+      <div class="benefits-grid reveal">
+        
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">🎸</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">107 Músicas Organizadas Por Nível</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">Do básico ao intermediário, você sempre sabe exatamente qual música praticar agora e qual é o próximo passo.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">📱</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">Videoaulas Por QR Code</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">É só apontar o celular e assistir. Sem aplicativos complicados, sem cadastros — funciona até para quem não é muito de tecnologia.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">🗺️</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">Mapas Visuais de Acordes</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">Nunca mais trave por esquecer onde colocar os dedos. Consulta rápida sempre que precisar.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">📖</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">Método Físico Seu Para Sempre</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">Um manual de verdade nas suas mãos, para consultar, rabiscar, levar para qualquer lugar — sem depender de internet.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">🎵</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">Tablaturas de Ponteados Completas</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">Aprenda os ponteados tradicionais que dão aquela alma à viola caipira, explicados nota por nota.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">⏰</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">Aprenda No Seu Ritmo</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">Sem horários fixos, sem deslocamento, sem pressa. Você estuda quando pode, quantas vezes quiser.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">👨‍🏫</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">35 Anos de Experiência Guiando Você</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">O Prof. Paulo Tavares já ensinou mais de 10.000 alunos. Você aprende com quem realmente sabe formar tocadores.</p>
+      </div>
+
+      <div class="benefit-card" style="background:#2D2520; border:1px solid #8B451322; border-radius:12px; padding:1.5rem; display:flex; flex-direction:column; gap:0.75rem; transition:transform 0.2s,box-shadow 0.2s;">
+        <div style="font-size:2rem;">🏠</div>
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:700; color:#F5F0EB; font-size:1.15rem; margin:0;">Aprenda Sem Sair de Casa</h3>
+        <p style="color:#B8A99A; font-size:0.95rem; margin:0; line-height:1.6;">Esqueça aulas caras e deslocamentos. Tudo que você precisa está no manual e no seu celular.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section id="depoimentos" style="padding:4rem 1.5rem; background:#1A1512;">
+    <div style="max-width:1100px; margin:0 auto;">
+      <h2 class="reveal" style="font-size:2rem; font-weight:800; text-align:center; margin-bottom:0.5rem;">
+        💬 Quem Já Transformou Sua Vida
+      </h2>
+      <p class="reveal" style="text-align:center; color:#B8A99A; margin-bottom:2.5rem;">Resultados reais de pessoas reais</p>
+      <div class="testimonials-grid reveal">
+        
+      <div class="testimonial-card" style="background:#2D2520; border-left:4px solid #E85D04; border-radius:12px; padding:1.75rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <p style="color:#F5F0EB; font-style:italic; font-size:1rem; margin:0; line-height:1.7;">"Eu achava que tinha passado da idade de aprender. Tentei de tudo e sempre desistia. Com esse método, em 1 mês eu já estava tocando 'Tristeza do Jeca' para minha esposa. Ela não acreditou. Eu também não."</p>
+        <div style="display:flex; align-items:center; gap:0.75rem; margin-top:0.5rem;">
+          <div style="width:44px; height:44px; border-radius:50%; background:#8B4513; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem;">A</div>
+          <div>
+            <p style="font-weight:700; color:#F5F0EB; margin:0;">Antônio Carlos, 62 anos</p>
+            <p style="color:#B8A99A; font-size:0.85rem; margin:0;">Aposentado de Ribeirão Preto - SP</p>
+          </div>
+        </div>
+        <div style="background:#4A7C5922; border-radius:8px; padding:0.5rem 0.75rem; color:#4A7C59; font-weight:600; font-size:0.9rem;">✅ Tocando suas primeiras músicas completas em 4 semanas</div>
+      </div>
+
+      <div class="testimonial-card" style="background:#2D2520; border-left:4px solid #E85D04; border-radius:12px; padding:1.75rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <p style="color:#F5F0EB; font-style:italic; font-size:1rem; margin:0; line-height:1.7;">"O QR Code foi uma salvação pra mim que não entendo muito de internet. É só apontar o celular e pronto, o professor está ali explicando tudo. Simples assim. Já aprendi 12 músicas!"</p>
+        <div style="display:flex; align-items:center; gap:0.75rem; margin-top:0.5rem;">
+          <div style="width:44px; height:44px; border-radius:50%; background:#8B4513; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem;">M</div>
+          <div>
+            <p style="font-weight:700; color:#F5F0EB; margin:0;">Maria Helena, 54 anos</p>
+            <p style="color:#B8A99A; font-size:0.85rem; margin:0;">Professora de Uberaba - MG</p>
+          </div>
+        </div>
+        <div style="background:#4A7C5922; border-radius:8px; padding:0.5rem 0.75rem; color:#4A7C59; font-weight:600; font-size:0.9rem;">✅ 12 músicas aprendidas em 2 meses, mesmo sem experiência com tecnologia</div>
+      </div>
+
+      <div class="testimonial-card" style="background:#2D2520; border-left:4px solid #E85D04; border-radius:12px; padding:1.75rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <p style="color:#F5F0EB; font-style:italic; font-size:1rem; margin:0; line-height:1.7;">"Levo o manual na boleia e estudo nos intervalos. Nunca imaginei que ia conseguir aprender na estrada. Mês passado toquei no aniversário da minha mãe, ela de 78 anos. Foi o melhor presente que já dei pra ela."</p>
+        <div style="display:flex; align-items:center; gap:0.75rem; margin-top:0.5rem;">
+          <div style="width:44px; height:44px; border-radius:50%; background:#8B4513; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem;">R</div>
+          <div>
+            <p style="font-weight:700; color:#F5F0EB; margin:0;">Roberto Mendes, 47 anos</p>
+            <p style="color:#B8A99A; font-size:0.85rem; margin:0;">Caminhoneiro de Goiânia - GO</p>
+          </div>
+        </div>
+        <div style="background:#4A7C5922; border-radius:8px; padding:0.5rem 0.75rem; color:#4A7C59; font-weight:600; font-size:0.9rem;">✅ Aprendeu viola caipira estudando durante viagens de trabalho</div>
+      </div>
+
+      <div class="testimonial-card" style="background:#2D2520; border-left:4px solid #E85D04; border-radius:12px; padding:1.75rem; display:flex; flex-direction:column; gap:0.75rem;">
+        <p style="color:#F5F0EB; font-style:italic; font-size:1rem; margin:0; line-height:1.7;">"Meu marido tocava viola e faleceu há 5 anos. Peguei a viola dele e decidi aprender pra manter a memória viva. Esse método me deu coragem. Hoje toco as músicas que ele tocava. É como se ele estivesse aqui."</p>
+        <div style="display:flex; align-items:center; gap:0.75rem; margin-top:0.5rem;">
+          <div style="width:44px; height:44px; border-radius:50%; background:#8B4513; display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.1rem;">D</div>
+          <div>
+            <p style="font-weight:700; color:#F5F0EB; margin:0;">Dona Aparecida, 67 anos</p>
+            <p style="color:#B8A99A; font-size:0.85rem; margin:0;">Dona de casa de Barretos - SP</p>
+          </div>
+        </div>
+        <div style="background:#4A7C5922; border-radius:8px; padding:0.5rem 0.75rem; color:#4A7C59; font-weight:600; font-size:0.9rem;">✅ Realizou o sonho de tocar as músicas do marido em sua homenagem</div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER SECTION -->
+  <section id="oferta" style="padding:4.5rem 1.5rem; background: linear-gradient(135deg, #8B451318 0%, #E85D0418 100%);">
+    <div style="max-width:720px; margin:0 auto; text-align:center;">
+      <h2 class="reveal" style="font-size:2.25rem; font-weight:900; margin-bottom:0.75rem;">
+        Tudo Que Você Recebe Hoje
+      </h2>
+      <p class="reveal" style="color:#B8A99A; font-size:1.05rem; margin-bottom:2rem;">Por menos de R$1 por dia, você leva para casa o método completo que já transformou mais de 10.000 pessoas em tocadores de viola caipira:</p>
+
+      <!-- Price Anchor -->
+      <div class="reveal" style="background:#2D2520; border-radius:16px; padding:2rem; margin-bottom:1.5rem; border:2px solid #E85D0444;">
+        <p style="color:#B8A99A; text-decoration:line-through; font-size:1.1rem; margin-bottom:0.25rem;">De Aulas particulares de viola custam R$150-200/mês. Em 1 ano, você gastaria R$1.800+ sem ter um material seu para consultar sempre</p>
+        <p style="font-size:3rem; font-weight:900; color:#E85D04; line-height:1.1; margin-bottom:0.25rem;">12x de R$ 28,65 no cartão (menos de R$1 por dia para realizar o sonho de uma vida)</p>
+        <p style="color:#4A7C59; font-weight:700; font-size:0.95rem;">🎉 Economia de mais de R$1.400 comparado a 1 ano de aulas presenciais — e o método é seu para sempre</p>
+      </div>
+
+      <!-- Bonuses -->
+      <div class="reveal" style="background:#2D2520; border-radius:16px; padding:1.75rem; margin-bottom:1.5rem; text-align:left;">
+        <h3 style="font-family:'Playfair Display',sans-serif; font-weight:800; color:#F5F0EB; margin-bottom:1rem; font-size:1.1rem;">🎁 E Mais Esses Bônus Inclusos:</h3>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          
+      <div style="display:flex; align-items:flex-start; gap:1rem; padding:1rem; background:#8B451311; border-radius:8px;">
+        <div style="background:#E85D04; color:white; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; flex-shrink:0;">1</div>
+        <p style="color:#F5F0EB; margin:0; font-size:0.95rem; line-height:1.5;">Acesso vitalício às videoaulas exclusivas por QR Code — assista quantas vezes quiser, para sempre</p>
+      </div>
+
+      <div style="display:flex; align-items:flex-start; gap:1rem; padding:1rem; background:#8B451311; border-radius:8px;">
+        <div style="background:#E85D04; color:white; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; flex-shrink:0;">2</div>
+        <p style="color:#F5F0EB; margin:0; font-size:0.95rem; line-height:1.5;">Mapa completo de acordes para consulta rápida — nunca mais trave por esquecer uma posição</p>
+      </div>
+
+      <div style="display:flex; align-items:flex-start; gap:1rem; padding:1rem; background:#8B451311; border-radius:8px;">
+        <div style="background:#E85D04; color:white; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:0.85rem; flex-shrink:0;">3</div>
+        <p style="color:#F5F0EB; margin:0; font-size:0.95rem; line-height:1.5;">Repertório de 107 músicas organizadas por nível de dificuldade — você sempre sabe qual é o próximo passo</p>
+      </div>
+        </div>
+      </div>
+
+      <!-- Urgency -->
+      <div class="reveal" style="background:#E85D0411; border:1px solid #E85D0444; border-radius:12px; padding:1.25rem; margin-bottom:2rem;">
+        <p style="color:#E85D04; font-weight:700; font-size:0.95rem;">⏰ O método físico tem tiragem limitada e os lotes anteriores esgotaram. Garanta o seu agora antes que entre em lista de espera — seu sonho de tocar viola já esperou tempo demais</p>
+
+        
+        <!-- Countdown Timer -->
+        <div id="countdown" style="display:flex; justify-content:center; gap:1rem; margin-top:1rem;">
+          <div style="text-align:center;">
+            <div id="hours" style="font-size:2rem; font-weight:900; color:#E85D04;">00</div>
+            <div style="font-size:0.75rem; color:#B8A99A;">horas</div>
+          </div>
+          <div style="font-size:2rem; font-weight:900; color:#E85D04;">:</div>
+          <div style="text-align:center;">
+            <div id="minutes" style="font-size:2rem; font-weight:900; color:#E85D04;">00</div>
+            <div style="font-size:0.75rem; color:#B8A99A;">minutos</div>
+          </div>
+          <div style="font-size:2rem; font-weight:900; color:#E85D04;">:</div>
+          <div style="text-align:center;">
+            <div id="seconds" style="font-size:2rem; font-weight:900; color:#E85D04;">00</div>
+            <div style="font-size:0.75rem; color:#B8A99A;">segundos</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Button -->
+      <a href="#" id="main-cta" class="pulse-cta" style="display:block; background:#E85D04; color:white; padding:1.25rem 2rem; border-radius:14px; font-size:1.2rem; font-weight:900; text-decoration:none; transition:transform 0.2s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+        🚀 QUERO TOCAR VIOLA CAIPIRA — GARANTIR MEU MANUAL AGORA
+      </a>
+      <p style="color:#B8A99A; font-size:0.82rem; margin-top:0.75rem;">Aproveite: últimas unidades do lote atual disponíveis</p>
+    </div>
+  </section>
+
+  <!-- GUARANTEE SECTION -->
+  <section id="garantia" style="padding:3.5rem 1.5rem; background:#2D2520;">
+    <div style="max-width:680px; margin:0 auto; text-align:center;">
+      <div class="reveal" style="background:#1A1512; border-radius:20px; padding:2.5rem; border:2px solid #4A7C5944; position:relative;">
+        <div style="font-size:3.5rem; margin-bottom:1rem;">🛡️</div>
+        <h2 style="font-size:1.75rem; font-weight:800; color:#4A7C59; margin-bottom:1rem;">Garantia Total</h2>
+        <p style="color:#B8A99A; line-height:1.8; font-size:1rem;">Você tem 7 dias para abrir o manual, assistir às primeiras videoaulas e experimentar o método. Se por qualquer motivo sentir que não é para você, basta pedir e devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso — porque sabemos que quando você começar a tocar, não vai querer parar. Seu sonho de tocar viola merece essa chance sem medo.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq" style="padding:4rem 1.5rem; background:#1A1512;">
+    <div style="max-width:740px; margin:0 auto;">
+      <h2 class="reveal" style="font-size:2rem; font-weight:800; text-align:center; margin-bottom:2.5rem;">
+        ❓ Perguntas Frequentes
+      </h2>
+      <div class="reveal" style="display:flex; flex-direction:column; gap:0.75rem;">
+        
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(0)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">Nunca toquei nenhum instrumento. Esse método é pra mim?</span>
+          <span id="faq-icon-0" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-0" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">Foi feito exatamente pra você! O método começa do zero absoluto, explicando desde como segurar a viola até os primeiros acordes. Mais de 10.000 alunos começaram assim e hoje tocam com confiança.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(1)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">Tenho mais de 50/60 anos. Não é tarde demais?</span>
+          <span id="faq-icon-1" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-1" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">De jeito nenhum! Grande parte dos nossos alunos tem entre 45 e 70 anos. A viola caipira não exige juventude — exige vontade. E o método foi pensado para respeitar seu ritmo, sem pressa.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(2)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">Não entendo nada de tecnologia. Vou conseguir usar o QR Code?</span>
+          <span id="faq-icon-2" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-2" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">Se você consegue tirar foto com o celular, consegue usar. É só abrir a câmera, apontar pro código na página e a videoaula abre sozinha. Mais fácil que mandar mensagem no WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(3)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">Qual a diferença disso pra aprender pelo YouTube?</span>
+          <span id="faq-icon-3" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-3" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">No YouTube você encontra milhares de vídeos soltos, sem ordem, um contradizendo o outro. Aqui você tem um método organizado: primeiro isso, depois aquilo, com exercícios práticos e 107 músicas em progressão. É a diferença entre andar em círculos e caminhar em linha reta até seu objetivo.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(4)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">Em quanto tempo vou conseguir tocar uma música?</span>
+          <span id="faq-icon-4" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-4" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">A maioria dos alunos toca sua primeira música completa entre 2 e 4 semanas. Depende de quanto tempo você dedica, mas seguindo o método, o progresso é garantido.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(5)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">E se eu não gostar ou não me adaptar?</span>
+          <span id="faq-icon-5" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-5" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">Você tem 7 dias de garantia incondicional. Se não gostar, devolvemos seu dinheiro sem perguntas. Você não arrisca nada.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" style="border:1px solid #8B451333; border-radius:10px; overflow:hidden;">
+        <button onclick="toggleFaq(6)" style="width:100%; text-align:left; padding:1.25rem 1.5rem; background:#2D2520; border:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem;">
+          <span style="font-family:'Playfair Display',sans-serif; font-weight:600; color:#F5F0EB; font-size:1rem;">O material é físico ou digital?</span>
+          <span id="faq-icon-6" style="color:#E85D04; font-size:1.5rem; flex-shrink:0; transition:transform 0.3s;">+</span>
+        </button>
+        <div id="faq-6" style="display:none; padding:1.25rem 1.5rem; background:#1A1512; border-top:1px solid #8B451322;">
+          <p style="color:#B8A99A; margin:0; line-height:1.7;">O manual é físico — um livro de verdade que chega na sua casa. As videoaulas você acessa pelo QR Code no celular. O melhor dos dois mundos: material pra consultar sempre + professor explicando em vídeo.</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA SECTION -->
+  <section id="cta-final" style="padding:5rem 1.5rem; background: linear-gradient(135deg, #8B4513, #E85D04); text-align:center;">
+    <div style="max-width:700px; margin:0 auto;">
+      <p class="fadeInUp" style="color:white; font-size:0.9rem; letter-spacing:0.1em; text-transform:uppercase; font-weight:600; margin-bottom:1rem; opacity:0.85;">Sua Transformação Começa Agora</p>
+      <h2 class="fadeInUp" style="font-size:2.5rem; font-weight:900; color:white; margin-bottom:1.25rem; line-height:1.2;" style="animation-delay:0.1s;">
+        Seu sonho de tocar viola começa aqui.
+      </h2>
+      <a href="#oferta" style="display:inline-block; background:white; color:#8B4513; padding:1.15rem 2.5rem; border-radius:12px; font-size:1.1rem; font-weight:800; text-decoration:none; margin-top:1rem; transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='scale(1.04)';this.style.boxShadow='0 8px 24px rgba(0,0,0,0.2)'" onmouseout="this.style.transform='scale(1)';this.style.boxShadow='none'">
+        👉 QUERO TOCAR VIOLA CAIPIRA — GARANTIR MEU MANUAL AGORA
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="background:#1A1512; border-top:1px solid #8B451322; padding:2rem 1.5rem; text-align:center;">
+    <p style="color:#B8A99A; font-size:0.85rem;">&copy; 2026 Descrição essencial para LP. Todos os direitos reservados.</p>
+    <p style="color:#B8A99A; font-size:0.78rem; margin-top:0.4rem; opacity:0.6;">Gerado por Landing Pages Creator Pro • Powered by AIOX</p>
+  </footer>
+
+<script>
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach((el) => observer.observe(el));
+
+  // FAQ toggle
+  function toggleFaq(i) {
+    const el = document.getElementById('faq-' + i);
+    const icon = document.getElementById('faq-icon-' + i);
+    const isOpen = el.style.display !== 'none';
+    el.style.display = isOpen ? 'none' : 'block';
+    icon.textContent = isOpen ? '+' : '×';
+    icon.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(45deg)';
+  }
+
+  
+  // Countdown timer (24h from page load)
+  const endTime = new Date().getTime() + (24 * 60 * 60 * 1000);
+  function updateCountdown() {
+    const now = new Date().getTime();
+    const diff = endTime - now;
+    if (diff <= 0) { document.getElementById('countdown').innerHTML = '<p style="color:red;font-weight:700;">⏰ Oferta expirada!</p>'; return; }
+    const h = Math.floor(diff / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('hours').textContent = String(h).padStart(2,'0');
+    document.getElementById('minutes').textContent = String(m).padStart(2,'0');
+    document.getElementById('seconds').textContent = String(s).padStart(2,'0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+  
+</script>
+</body>
+</html>
